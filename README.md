@@ -20,7 +20,7 @@ A machine learning project that classifies Iris flowers into three species (Seto
 
 1. Clone the repository:
    ```bash
-   git clone <your-repo-url>
+   git clone https://github.com/21108144-code/iris-flower-classification
    cd "Iris Flower Classification"
    ```
 
