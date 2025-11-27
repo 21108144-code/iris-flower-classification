@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Iris Flower Classification</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>Iris Classification</h1>
+            <p>Enter flower measurements to identify the species.</p>
+        </header>
+
+        <main>
+            <form id="prediction-form">
+                <div class="input-group">
+                    <label for="sepal_length">Sepal Length (cm)</label>
+                    <input type="number" id="sepal_length" name="sepal_length" step="0.1" required placeholder="e.g. 5.1">
+                </div>
+                <div class="input-group">
+                    <label for="sepal_width">Sepal Width (cm)</label>
+                    <input type="number" id="sepal_width" name="sepal_width" step="0.1" required placeholder="e.g. 3.5">
+                </div>
+                <div class="input-group">
+                    <label for="petal_length">Petal Length (cm)</label>
+                    <input type="number" id="petal_length" name="petal_length" step="0.1" required placeholder="e.g. 1.4">
+                </div>
+                <div class="input-group">
+                    <label for="petal_width">Petal Width (cm)</label>
+                    <input type="number" id="petal_width" name="petal_width" step="0.1" required placeholder="e.g. 0.2">
+                </div>
+                <button type="submit" id="classify-btn">Classify Flower</button>
+            </form>
+
+            <div id="result-area" class="hidden">
+                <h2>Prediction Result</h2>
+                <div id="prediction-text" class="prediction-text"></div>
+                <div id="flower-image" class="flower-image"></div>
+            </div>
+        </main>
+    </div>
+    <script src="{{ url_for('static', filename='script.js') }}"></script>
+</body>
+</html>
